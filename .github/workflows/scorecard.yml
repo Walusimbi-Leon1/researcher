@@ -12,9 +12,6 @@ name: Scorecard
 
 on:
   branch_protection_rule:
-  schedule:
-    # Weekly, Mondays at 07:00 UTC.
-    - cron: '0 7 * * 1'
   push:
     branches:
       - main

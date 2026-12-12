@@ -13,9 +13,6 @@ name: OSV-Scanner
 # vulnerable deps at PR time). This workflow fills the scheduled-drift gap.
 
 on:
-  schedule:
-    # Weekly, Mondays at 12:30 UTC.
-    - cron: "30 12 * * 1"
   workflow_dispatch:
 
 permissions: {}
